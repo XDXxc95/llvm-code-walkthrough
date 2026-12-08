@@ -1,2 +1,3 @@
-# HTML 产物按二进制存：避免 CRLF/LF 归一化改变字节，保证校验和可复核
+# 统一行尾：文本按 LF 存；HTML 快照是二进制产物，禁止换行归一化
+* text=auto eol=lf
 *.html -text
