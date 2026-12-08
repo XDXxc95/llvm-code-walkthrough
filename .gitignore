@@ -1,0 +1,5 @@
+# 机器生成的参考快照，不入库
+refs/
+*.log
+*.tmp
+.DS_Store
