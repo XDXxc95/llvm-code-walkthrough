@@ -40,3 +40,9 @@
 
 ## 记录
 
+### W1-1 · 2026-12-08 · 90min · 进行中
+- 读：PassManager.h:89（PassInfoMixin）、PassBuilder.h:114（class PassBuilder）、PassBuilder.cpp:2654（parseFunctionPassPipeline）、PrintPasses.cpp:120（shouldPrint*）
+- 跑（原始输出）：
+- 答：①… ②… ③…
+- 差在哪（半过/不过才写）：
+- 下次从哪开始：
