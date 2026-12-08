@@ -28,14 +28,14 @@
 
 ## 0.1 单文件离线阅读版
 
-`llvm-mlir-study.html`（4.60 MB，双击即开）是这套文档的**合订本**：21 篇全文内嵌、39 张架构图用内嵌的 Mermaid 离线渲染、596 个小节可全文搜索、支持深浅色与打印成 PDF，不联网也能用。
+`dist/llvm-mlir-study.html`（4.60 MB，双击即开）是这套文档的**合订本**：21 篇全文内嵌、39 张架构图用内嵌的 Mermaid 离线渲染、596 个小节可全文搜索、支持深浅色与打印成 PDF，不联网也能用。
 
 排版沿用 `longform-doc` 那套版式语言：暖纸底色 + 点阵、衬线正文 17px/1.86、无衬线标题、青色主调（`#0e7490`）配琥珀色标记（`#b45309`）、章号徽标、卡片化表格与架构图、深色代码块。
 
 改完任何 `.md` 后重新生成：
 
 ```bash
-python _scratch/build_html.py     # 输出 llvm-mlir-study/llvm-mlir-study.html
+python3 scripts/build_html.py     # 在 notes 仓库根目录运行，输出 dist/llvm-mlir-study.html
 ```
 
 两个已知的坑（构建脚本已处理）：
@@ -68,7 +68,7 @@ node tools/cdp.mjs http://127.0.0.1:9334 "(()=>{const L=s=>Math.round(document.q
 ## 1. 目录清单与阅读顺序
 
 ```text
-llvm-mlir-study/
+study/
 ├── README.md                      ← 你正在读的这份（导航 + 规范 + 术语表）
 ├── llvm/
 │   ├── 01-全景架构.md              分层、组件边界、一次编译的完整生命周期

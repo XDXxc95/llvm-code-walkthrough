@@ -11,7 +11,8 @@
 | `guides/` | 操作手册、验收记录、科研 Pass 工位、从源码到编译安装等长文 |
 | `scripts/` | 环境切换（`env.sh`）、构建与验证脚本 |
 | `plans/` | 执行计划与打卡（如 `llvm-12周-进度.md`） |
-| `study-backup/` | 学习文档与 HTML 产物快照（见其中 `BACKUP.md`） |
+| `study/` | **权威文档源**：21 篇 Markdown（llvm/ 13 篇 + mlir/ 7 篇 + README） |
+| `dist/` | 构建产物（HTML 合订本），由 `scripts/build_html.py` 生成，不进版本库 |
 | `refs/` | 参考快照（CMake 缓存等），**不进版本库** |
 
 ## 约定
